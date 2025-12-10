@@ -1,0 +1,33 @@
+{
+  "name": "traffic-simulator",
+  "version": "1.0.0",
+  "description": "Simulateur de trafic web réaliste pour projets white hat hacking",
+  "main": "index.js",
+  "bin": {
+    "traffic-sim": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "simulate": "node index.js",
+    "test": "echo \"Tests à implémenter\" && exit 0"
+  },
+  "keywords": [
+    "traffic",
+    "simulator",
+    "playwright",
+    "whitehat",
+    "hacking",
+    "security"
+  ],
+  "author": "Votre Nom",
+  "license": "MIT",
+  "dependencies": {
+    "playwright": "^1.40.0",
+    "commander": "^11.0.0",
+    "chalk": "^5.3.0"
+  },
+  
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
